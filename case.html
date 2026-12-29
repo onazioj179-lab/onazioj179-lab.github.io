@@ -8,19 +8,19 @@
 <meta name="description" content="Project case study — Onazi Treasure OJ.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Case Study — Onazi Treasure OJ">
-<meta property="og:description" content="Selected work by Onazi Treasure OJ — software engineer.">
+<meta property="og:description" content="Selected work by Onazi Treasure OJ — engineer and creative technologist.">
 <meta property="og:image" content="https://onazioj179-lab.github.io/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:site_name" content="Onazi Treasure OJ">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://onazioj179-lab.github.io/og.png">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#09090B">
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#FAFAF9">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#000000">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Cstyle%3Erect%7Bfill:%2309090B%7Dtext%7Bfill:%2300C8FF%7D@media(prefers-color-scheme:light)%7Brect%7Bfill:%23FAFAF9%7Dtext%7Bfill:%23007AA3%7D%7D%3C/style%3E%3Crect%20width='64'%20height='64'/%3E%3Ctext%20x='32'%20y='43'%20text-anchor='middle'%20font-family='Arial,Helvetica,sans-serif'%20font-weight='800'%20font-size='30'%3EOJ%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Cstyle%3Erect%7Bfill:%23000000%7Dtext%7Bfill:%2300C8FF%7D@media(prefers-color-scheme:light)%7Brect%7Bfill:%23FFFFFF%7Dtext%7Bfill:%230071E3%7D%7D%3C/style%3E%3Crect%20width='64'%20height='64'/%3E%3Ctext%20x='32'%20y='43'%20text-anchor='middle'%20font-family='Arial,Helvetica,sans-serif'%20font-weight='800'%20font-size='30'%3EOJ%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -30,38 +30,40 @@
 <nav class="site-nav" aria-label="Primary">
   <div class="nav-inner">
     <a class="brand" href="index.html">Onazi Treasure OJ</a>
-    <div class="nav-right">
-      <a class="nav-back" href="index.html#work"><svg class="ic" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg>All work</a>
-    </div>
+    <a class="nav-back" href="index.html#work"><svg class="ic" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg>Work</a>
   </div>
 </nav>
 
 <main class="case-main" id="case-root">
   <div class="wrap">
-    <header class="case-header">
-      <div class="project-eyebrow reveal" id="c-idx"></div>
+    <div class="case-head">
+      <div class="p-idx reveal" id="c-idx"></div>
       <h1 class="c-title reveal" id="c-title"></h1>
       <p class="c-role reveal" id="c-role"></p>
-    </header>
+    </div>
 
     <div class="case-grid">
       <div class="case-body reveal" id="c-body"></div>
       <aside class="reveal">
-        <div class="case-side-box">
-          <h3 id="c-access-label">Access</h3>
-          <p id="c-access-value"></p>
-          <ul class="case-side-list" id="c-feat"></ul>
-          <div class="case-side-actions">
-            <a class="btn primary sm" id="c-access-link" style="display:none" target="_blank" rel="noopener"></a>
-            <a class="btn sm" href="index.html#contact">Ask about this project</a>
+        <div class="case-meta-list">
+          <div class="case-meta-row">
+            <div class="mk" id="c-access-label">Access</div>
+            <p id="c-access-value"></p>
+            <div class="case-actions">
+              <a class="btn-primary" id="c-access-link" style="display:none" target="_blank" rel="noopener"></a>
+            </div>
+          </div>
+          <div class="case-meta-row">
+            <div class="mk">Highlights</div>
+            <ul id="c-feat"></ul>
           </div>
         </div>
       </aside>
     </div>
 
     <div class="case-gallery reveal" id="c-gallery" style="display:none">
-      <div class="sec-head" style="margin-bottom:24px"><span class="num">UI</span><h2>Screens</h2><span class="bar"></span></div>
-      <div class="case-gallery-grid" id="c-gallery-grid"></div>
+      <div class="sec-head" style="margin-bottom:24px"><span class="num">UI</span><h2>Screens</h2></div>
+      <div class="case-gallery-list" id="c-gallery-grid"></div>
     </div>
 
     <div class="case-nav reveal">
@@ -89,6 +91,7 @@
 </footer>
 
 <script src="projects.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
 <script src="app.js"></script>
 <script>
   (function(){
@@ -98,17 +101,17 @@
 
     if(!P){
       document.getElementById('case-root').innerHTML =
-        '<div class="wrap"><div class="project-eyebrow">404</div>' +
-        '<h1 class="c-title">Project not found</h1>' +
-        '<p class="c-role">That project does not exist. Return to the work index.</p>' +
-        '<div style="margin-top:28px"><a class="btn primary" href="index.html#work">All work</a></div></div>';
+        '<div class="wrap"><div class="p-idx">404</div>' +
+        '<h1 class="c-title">Not found</h1>' +
+        '<p class="c-role">Return to the work index.</p>' +
+        '<div style="margin-top:28px"><a class="btn-primary" href="index.html#work">Back to work</a></div></div>';
       return;
     }
 
     document.title = P.title + ' — Onazi Treasure OJ';
     const md = document.querySelector('meta[name="description"]');
     if(md && P.summary) md.setAttribute('content', P.title + ' — ' + P.summary);
-    document.getElementById('c-idx').textContent = P.idx + ' / ' + P.tag + ' · ' + P.status;
+    document.getElementById('c-idx').textContent = P.idx + ' · ' + P.status;
     document.getElementById('c-title').textContent = P.title;
     document.getElementById('c-role').textContent = P.role;
     document.getElementById('c-body').innerHTML = P.body.map(p=>'<p>'+esc(p)+'</p>').join('');
@@ -121,7 +124,7 @@
       const l = document.getElementById('c-access-link');
       l.style.display = 'inline-flex';
       l.setAttribute('href', P.link.href);
-      l.innerHTML = esc(P.link.label) + '<svg class="ic" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg>';
+      l.textContent = P.link.label;
     }
     if(P.gallery && P.gallery.length){
       const g = document.getElementById('c-gallery');
@@ -149,15 +152,6 @@
         ne.querySelector('.pn').textContent = window.PROJECTS[next].title;
       }
     }
-
-    const lb = document.getElementById('lightbox'), lbImg = document.getElementById('lb-img');
-    const close = ()=>{ lb.classList.remove('open'); lb.setAttribute('aria-hidden','true'); document.body.style.overflow=''; };
-    document.addEventListener('click', e=>{
-      const img = e.target.closest('.case-shot img');
-      if(img){ lbImg.src = img.currentSrc || img.src; lb.classList.add('open'); lb.setAttribute('aria-hidden','false'); document.body.style.overflow='hidden'; return; }
-      if(lb.classList.contains('open')) close();
-    });
-    addEventListener('keydown', e=>{ if(e.key === 'Escape' && lb.classList.contains('open')) close(); });
   })();
 </script>
 </body>
