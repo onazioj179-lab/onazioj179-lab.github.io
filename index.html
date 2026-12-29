@@ -3,599 +3,432 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="color-scheme" content="light dark">
-<title>Onazi Treasure OJ — Engineer &amp; Creative Technologist</title>
-<meta name="description" content="Onazi Treasure OJ — full-stack engineer &amp; creative technologist. 8+ years shipping production-grade web, mobile, and desktop applications. Architecture, engineering, UI, and deployment.">
+<meta name="color-scheme" content="dark light">
+<title>Onazi Treasure OJ — Desktop Software, Audio Plugins &amp; Private Systems</title>
+<meta name="description" content="Onazi Treasure OJ — software engineer building desktop applications, audio plugins, and private systems. Available for full-time, contract, and custom builds.">
 <meta name="author" content="Onazi Treasure OJ">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0A0A0B">
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#09090B">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#FAFAF9">
 <link rel="canonical" href="https://onazioj179-lab.github.io/">
 <!-- Open Graph -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="Onazi Treasure OJ — Engineer & Creative Technologist">
-<meta property="og:description" content="Full-stack engineer shipping production-grade web, mobile, and desktop applications. Architecture, engineering, UI, and deployment.">
+<meta property="og:title" content="Onazi Treasure OJ — Desktop Software, Audio Plugins &amp; Private Systems">
+<meta property="og:description" content="Software engineer building desktop applications, audio plugins, and private systems — from architecture to launch.">
 <meta property="og:url" content="https://onazioj179-lab.github.io/">
-<meta property="og:image" content="https://onazioj179-lab.github.io/og.png"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Onazi Treasure OJ - Engineer and Creative Technologist">
+<meta property="og:image" content="https://onazioj179-lab.github.io/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:site_name" content="Onazi Treasure OJ">
-<!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Onazi Treasure OJ — Engineer & Creative Technologist">
-<meta name="twitter:description" content="Full-stack engineer shipping production-grade web, mobile, and desktop applications.">
 <meta name="twitter:image" content="https://onazioj179-lab.github.io/og.png">
-<!-- Structured data -->
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
   "@type":"Person",
   "name":"Onazi Treasure OJ",
-  "jobTitle":"Full-Stack Engineer & Creative Technologist",
+  "jobTitle":"Software Engineer",
   "url":"https://onazioj179-lab.github.io/",
   "sameAs":["https://github.com/onazioj179-lab"],
   "address":{"@type":"PostalAddress","addressLocality":"Abuja","addressCountry":"NG"},
-  "knowsAbout":["TypeScript","Rust","Python","React","Electron","Systems Architecture","Audio Plugins","Legal Tech"]
+  "knowsAbout":["TypeScript","Rust","Python","Desktop Software","Audio Plugins","Privacy Software"]
 }
 </script>
-<noscript><style>
-  .reveal,.eyebrow,h1 .l,.lede,.meta-row,.scroll-cue{opacity:1!important;transform:none!important;filter:none!important;clip-path:none!important}
-  #loader{display:none}
-  .statement-text .word{opacity:1}
-</style></noscript>
-<!-- Favicon: OJ monogram (adapts to system light/dark) -->
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Cstyle%3Erect%7Bfill:%230A0A0B%7Dtext%7Bfill:%2300C8FF%7D@media(prefers-color-scheme:light)%7Brect%7Bfill:%23FFFFFF%7Dtext%7Bfill:%230086B3%7D%7D%3C/style%3E%3Crect%20width='64'%20height='64'/%3E%3Ctext%20x='32'%20y='44'%20text-anchor='middle'%20font-family='Arial,Helvetica,sans-serif'%20font-weight='800'%20font-size='32'%3EOJ%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Cstyle%3Erect%7Bfill:%2309090B%7Dtext%7Bfill:%2300C8FF%7D@media(prefers-color-scheme:light)%7Brect%7Bfill:%23FAFAF9%7Dtext%7Bfill:%23007AA3%7D%7D%3C/style%3E%3Crect%20width='64'%20height='64'/%3E%3Ctext%20x='32'%20y='43'%20text-anchor='middle'%20font-family='Arial,Helvetica,sans-serif'%20font-weight='800'%20font-size='30'%3EOJ%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --ink:#0A0A0B;
-    --panel:#121214;
-    --paper:#F3F1EA;
-    --paper-2:#171719;
-    --accent:#00C8FF;
-    --line:rgba(243,241,234,.16);
-    --line-2:rgba(243,241,234,.08);
-    --mut:rgba(243,241,234,.50);
-    --nav-bg:rgba(10,10,11,.72);
-    --scrim:rgba(6,6,7,.78);
-    --glow:rgba(0,200,255,.07);
-    --disp:'Bricolage Grotesque',sans-serif;
-    --body:'Newsreader',serif;
-    --mono:'JetBrains Mono',monospace;
-    --r:8px;
-  }
-  /* Consistent rounding + clean section rhythm across the whole page */
-  .visual,.modal-card,.modal-close,.more-cell,.cform input,.cform textarea,.cform button,
-  .m-cta,.feat span,.c-tag{border-radius:var(--r)}
-  section[id],header{scroll-margin-top:74px}
-  /* Light mode — same house, daylight showroom. Follows the system theme automatically. */
-  @media (prefers-color-scheme: light){
-    :root{
-      --ink:#FFFFFF;
-      --panel:#F5F5F7;
-      --paper:#0A0A0B;
-      --paper-2:#F0F0F2;
-      --accent:#0086B3;
-      --line:rgba(10,10,11,.16);
-      --line-2:rgba(10,10,11,.08);
-      --mut:rgba(10,10,11,.55);
-      --nav-bg:rgba(255,255,255,.78);
-      --scrim:rgba(10,10,11,.45);
-      --glow:rgba(0,134,179,.06);
-    }
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth;background:var(--ink);color-scheme:light dark}
-  body{
-    background:var(--ink);
-    color:var(--paper);
-    font-family:var(--body);
-    font-size:18px;
-    line-height:1.55;
-    -webkit-font-smoothing:antialiased;
-    overflow-x:hidden;
-    background-image:radial-gradient(120% 80% at 80% -10%, var(--glow), transparent 60%);
-  }
-  ::selection{background:var(--accent);color:var(--ink)}
-  a{color:inherit}
-
-  .mono{font-family:var(--mono);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase}
-  .wrap{max-width:1120px;margin:0 auto;padding:0 28px}
-  .ic{width:1em;height:1em;stroke:currentColor;stroke-width:1.6;fill:none;stroke-linecap:square;stroke-linejoin:miter;flex:none}
-
-  /* NAV */
-  nav{
-    position:fixed;top:0;left:0;right:0;z-index:50;
-    display:flex;justify-content:space-between;align-items:center;
-    padding:16px 28px;
-    background:color-mix(in srgb,var(--ink) 92%,transparent);
-    border-bottom:1px solid var(--line-2);
-    color:var(--paper);
-  }
-  nav .brand{font-family:var(--mono);font-size:.74rem;letter-spacing:.20em;text-transform:uppercase}
-  nav .links{display:flex;gap:24px}
-  nav a{text-decoration:none;font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);transition:color .2s}
-  nav a:hover{color:var(--accent)}
-  .menu-btn{display:none;flex-direction:column;justify-content:center;gap:6px;background:none;border:none;padding:10px;cursor:pointer;min-width:44px;min-height:44px}
-  .menu-btn span{display:block;width:22px;height:2px;background:var(--paper);transition:transform .3s ease}
-  .menu-btn.open span:nth-child(1){transform:translateY(4px) rotate(45deg)}
-  .menu-btn.open span:nth-child(2){transform:translateY(-4px) rotate(-45deg)}
-  .mobile-menu{position:fixed;inset:0;z-index:45;background:var(--ink);display:flex;flex-direction:column;justify-content:center;padding:80px 30px 40px;opacity:0;visibility:hidden;transition:opacity .35s ease,visibility .35s ease}
-  .mobile-menu.open{opacity:1;visibility:visible}
-  .mobile-menu a{display:flex;align-items:baseline;gap:16px;text-decoration:none;font-family:var(--disp);font-weight:800;font-size:clamp(1.8rem,9vw,2.6rem);text-transform:uppercase;letter-spacing:-.02em;color:var(--paper);padding:18px 0;border-bottom:1px solid var(--line-2)}
-  .mobile-menu a .mi{font-family:var(--mono);font-size:.64rem;color:var(--accent);letter-spacing:.12em}
-  .mobile-menu .mm-foot{margin-top:auto;font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
-  @media(max-width:640px){nav .links{display:none}.menu-btn{display:flex}}
-
-  /* HERO */
-  header{
-    min-height:100vh;display:flex;flex-direction:column;justify-content:center;
-    padding:120px 28px 64px;position:relative;
-    border-bottom:1px solid var(--line);
-  }
-  header .wrap{width:100%}
-  .eyebrow{display:flex;gap:12px;align-items:center;color:var(--mut);margin-bottom:30px;opacity:0;animation:rise .9s .1s forwards}
-  .eyebrow .dot{width:7px;height:7px;background:var(--accent);border-radius:50%;flex:none}
-  h1{
-    font-family:var(--disp);font-weight:800;
-    font-size:clamp(3.2rem,11vw,9rem);
-    line-height:.9;letter-spacing:-.035em;
-    text-transform:uppercase;
-  }
-  h1 .l{display:block;opacity:0;animation:rise 1s forwards}
-  h1 .l:nth-child(1){animation-delay:.16s}
-  h1 .l:nth-child(2){animation-delay:.28s}
-  h1 .l .ac{color:var(--accent)}
-  .lede{
-    max-width:560px;margin-top:36px;font-size:1.34rem;line-height:1.5;color:var(--paper);
-    opacity:0;animation:rise 1s .44s forwards;
-  }
-  .meta-row{display:flex;flex-wrap:wrap;gap:30px 50px;margin-top:50px;opacity:0;animation:rise 1s .58s forwards}
-  .meta-row .m .k{color:var(--mut);margin-bottom:8px}
-  .meta-row .m .v{font-family:var(--disp);font-weight:600;font-size:1.06rem}
-  .scroll-cue{position:absolute;bottom:30px;left:50%;transform:translateX(-50%);color:var(--mut);display:flex;align-items:center;gap:8px;opacity:0;animation:rise 1s 1s forwards}
-
-  /* The cue is absolutely positioned, so on phones / short screens the stacked hero content runs into it */
-  @media(max-width:760px),(max-height:700px){.scroll-cue{display:none}}
-
-  @keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:translateY(0)}}
-
-  /* SECTION SHELL */
-  section{padding:104px 0;border-bottom:1px solid var(--line)}
-  @media(max-width:640px){section{padding:68px 0}}
-  .sec-head{display:flex;align-items:center;gap:16px;margin-bottom:58px}
-  .sec-head .num{font-family:var(--mono);font-size:.74rem;color:var(--accent);letter-spacing:.1em}
-  .sec-head .bar{height:1px;flex:1;background:var(--line)}
-  .sec-head h2{font-family:var(--disp);font-weight:800;font-size:clamp(1.9rem,4vw,3rem);letter-spacing:-.02em;text-transform:uppercase;line-height:1}
-
-  /* ABOUT */
-  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px}
-  .about-grid p{font-size:1.22rem;line-height:1.6}
-  .about-grid p+p{margin-top:20px}
-  .skills{display:flex;flex-direction:column}
-  .skill-row{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:16px 0;border-top:1px solid var(--line)}
-  .skill-row:last-child{border-bottom:1px solid var(--line)}
-  .skill-row .lhs{display:flex;align-items:center;gap:12px}
-  .skill-row .lhs .ic{font-size:1rem;color:var(--accent)}
-  .skill-row .label{font-family:var(--disp);font-weight:600;font-size:1.06rem}
-  .skill-row .tags{font-family:var(--mono);font-size:.66rem;color:var(--mut);letter-spacing:.06em;text-align:right}
-  @media(max-width:760px){.about-grid{grid-template-columns:1fr;gap:36px}}
-
-  /* WORK */
-  .project{
-    display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:50px;align-items:start;
-    padding:56px 0;border-top:1px solid var(--line);
-  }
-  .project:first-of-type{border-top:none;padding-top:0}
-  .project .idx{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:.70rem;color:var(--accent);letter-spacing:.1em;margin-bottom:16px}
-  .project .idx a{text-decoration:none;color:var(--mut);transition:color .2s}
-  .project .idx a:hover{color:var(--accent)}
-  .project h3{font-family:var(--disp);font-weight:800;font-size:clamp(2rem,5vw,3.4rem);letter-spacing:-.03em;line-height:.94;text-transform:uppercase;margin-bottom:10px}
-  .project .role{font-family:var(--mono);font-size:.70rem;color:var(--mut);letter-spacing:.1em;text-transform:uppercase;margin-bottom:22px}
-  .project .desc{font-size:1.15rem;line-height:1.55;margin-bottom:24px}
-  .feat{display:flex;flex-wrap:wrap;gap:8px}
-  .feat span{font-family:var(--mono);font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;padding:6px 11px;border:1px solid var(--line);color:var(--mut)}
-  .visual{
-    aspect-ratio:4/3;border:1px solid var(--line);background:var(--panel);color:var(--paper);
-    display:flex;flex-direction:column;justify-content:space-between;padding:24px;position:relative;overflow:hidden;
-  }
-  .visual::after{content:"";position:absolute;inset:0;background:radial-gradient(100% 70% at 100% 0%, var(--glow), transparent 55%);pointer-events:none}
-  .visual.lite{background:transparent;border:1px dashed var(--line)}
-  .visual .vtop{display:flex;justify-content:space-between;align-items:center}
-  .visual .vtop .ic{font-size:1.25rem;color:var(--accent)}
-  .visual .tag{font-family:var(--mono);font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
-  .visual .big{font-family:var(--disp);font-weight:800;font-size:clamp(2.4rem,7vw,4.4rem);line-height:.88;letter-spacing:-.035em;text-transform:uppercase}
-  .visual .ph-note{font-family:var(--mono);font-size:.64rem;letter-spacing:.06em;color:var(--accent)}
-  @media(max-width:760px){.project{grid-template-columns:1fr;gap:26px}.visual{order:-1}}
-
-  /* MORE */
-  .more-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
-  .more-cell{background:var(--ink);padding:28px;min-height:180px;display:flex;flex-direction:column;justify-content:space-between;transition:background .25s}
-  .more-cell:hover{background:var(--panel)}
-  .more-cell .ct{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:.64rem;letter-spacing:.1em;color:var(--accent);text-transform:uppercase}
-  .more-cell .ct .ic{font-size:1rem}
-  .more-cell h4{font-family:var(--disp);font-weight:700;font-size:1.32rem;letter-spacing:-.01em}
-  .more-cell p{font-size:.98rem;color:var(--mut);line-height:1.45}
-  .more-cell.add{align-items:center;justify-content:center;text-align:center;border:1px dashed var(--line);background:transparent;color:var(--mut)}
-  .more-cell.add span{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase}
-  @media(max-width:760px){.more-grid{grid-template-columns:1fr}}
-
-  /* CONTACT */
-  #contact{border-bottom:none;padding-bottom:112px}
-  .contact-h{font-family:var(--disp);font-weight:800;font-size:clamp(2.4rem,8vw,6rem);letter-spacing:-.035em;line-height:.94;text-transform:uppercase}
-  .contact-h .ac{color:var(--accent)}
-  .contact-links{display:flex;flex-direction:column;margin-top:46px;border-top:1px solid var(--line)}
-  .contact-links a{display:flex;align-items:center;gap:14px;padding:20px 0;border-bottom:1px solid var(--line);text-decoration:none;font-family:var(--mono);font-size:.84rem;letter-spacing:.06em;color:var(--paper);transition:color .2s,padding-left .2s}
-  .contact-links a .ic{font-size:1.15rem;color:var(--accent);transition:transform .2s}
-  .contact-links a .arr{margin-left:auto;font-size:1rem;color:var(--mut);transition:transform .2s,color .2s}
-  .contact-links a:hover{color:var(--accent);padding-left:10px}
-  .contact-links a:hover .arr{transform:translate(4px,-4px);color:var(--accent)}
-  footer{padding:26px 28px;display:flex;justify-content:space-between;color:var(--mut);font-family:var(--mono);font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;border-top:1px solid var(--line)}
-
-  /* reveal */
-  .reveal{opacity:0;transform:translateY(34px);filter:blur(7px);clip-path:inset(0 0 8% 0);transition:opacity .95s cubic-bezier(.16,1,.3,1),transform .95s cubic-bezier(.16,1,.3,1),filter .95s ease,clip-path .95s cubic-bezier(.16,1,.3,1)}
-  .reveal.in{opacity:1;transform:none;filter:none;clip-path:inset(0 0 0 0)}
-
-  /* MOTION: smooth scroll + hero takeover when JS motion is active */
-  html.lenis,html.lenis body{height:auto}
-  .lenis.lenis-smooth{scroll-behavior:auto!important}
-  .lenis.lenis-stopped{overflow:hidden}
-  html.js-motion .eyebrow,
-  html.js-motion h1 .w,
-  html.js-motion .lede,
-  html.js-motion .meta-row,
-  html.js-motion .scroll-cue{opacity:0;animation:none}
-  h1 .line{display:block;overflow:hidden}
-  h1 .w{display:inline-block;will-change:transform}
-  h1 .w.ac{color:var(--accent)}
-
-  /* STATEMENT (Apple/Balenciaga pinned big-type moment) */
-  .statement{min-height:86vh;display:flex;align-items:center;padding:104px 0;border-bottom:1px solid var(--line);overflow:hidden}
-  @media(max-width:640px){.statement{min-height:auto;padding:80px 0}}
-  .statement-text{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:clamp(2.2rem,7.4vw,6.4rem);line-height:1.0;letter-spacing:-.035em;max-width:15ch}
-  .statement-text .word{display:inline-block;opacity:.14;transition:opacity .35s ease}
-  .statement-text .word.lit{opacity:1}
-  .statement-text .ac{color:var(--accent)}
-
-  /* FILM GRAIN (cinematic luxury layer) */
-  .grain{position:fixed;inset:-50%;z-index:5;pointer-events:none;opacity:.025;mix-blend-mode:overlay;
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-    animation:grain-shift 1.2s steps(4) infinite}
-  @media (prefers-color-scheme: light){.grain{mix-blend-mode:multiply;opacity:.035}}
-  @keyframes grain-shift{0%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-2%)}75%{transform:translate(-2%,-3%)}100%{transform:translate(2%,2%)}}
-
-  @media (prefers-reduced-motion: reduce){
-    .reveal{opacity:1;transform:none;filter:none;clip-path:none;transition:none}
-    .statement-text .word{opacity:1}
-    .marquee-track{animation:none}
-    .grain{animation:none}
-    html{scroll-behavior:auto}
-  }
-
-  /* SCROLL PROGRESS */
-  #progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--accent);z-index:100;transition:width .08s linear;box-shadow:0 0 12px color-mix(in srgb,var(--accent) 60%,transparent)}
-
-  /* CUSTOM CURSOR */
-  .cursor-dot{position:fixed;top:0;left:0;width:9px;height:9px;border-radius:50%;background:var(--accent);pointer-events:none;z-index:200;transform:translate(-50%,-50%);transition:width .22s ease,height .22s ease,background .22s ease;will-change:left,top}
-  .cursor-dot.big{width:48px;height:48px;background:color-mix(in srgb,var(--accent) 18%,transparent);border:1px solid color-mix(in srgb,var(--accent) 50%,transparent)}
-  @media(hover:none),(pointer:coarse){.cursor-dot{display:none!important}}
-
-  /* MARQUEE */
-  .marquee{overflow:hidden;white-space:nowrap;padding:13px 0;background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-  .marquee-track{display:inline-flex;align-items:center;animation:scroll-x 44s linear infinite;will-change:transform}
-  .marquee:hover .marquee-track{animation-play-state:paused}
-  .marquee i{font-style:normal;font-family:var(--mono);font-size:.64rem;letter-spacing:.22em;text-transform:uppercase;padding:0 24px;color:var(--mut)}
-  .marquee i .star{color:var(--accent);padding:0 3px;font-size:.56rem}
-  @keyframes scroll-x{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-
-  /* STATS */
-  .stats-band{padding:84px 0;border-bottom:1px solid var(--line)}
-  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
-  .stat .n{font-family:var(--disp);font-weight:800;font-size:clamp(2.6rem,6vw,4.2rem);letter-spacing:-.035em;line-height:1;color:var(--paper)}
-  .stat .l{color:var(--mut);margin-top:12px}
-  @media(max-width:760px){.stats{grid-template-columns:1fr 1fr;gap:36px 22px}}
-
-  /* CONTACT FORM */
-  .cform{margin-top:54px;display:grid;gap:16px;max-width:640px}
-  .cform .row{display:grid;gap:16px;grid-template-columns:1fr 1fr}
-  .cform input,.cform textarea{width:100%;background:transparent;border:1px solid var(--line);color:var(--paper);font-family:var(--mono);font-size:.82rem;letter-spacing:.03em;padding:16px;outline:none;transition:border-color .2s,box-shadow .2s}
-  .cform input:focus,.cform textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 12%,transparent)}
-  .cform textarea{min-height:140px;resize:vertical}
-  .cform input::placeholder,.cform textarea::placeholder{color:var(--mut);text-transform:uppercase;letter-spacing:.12em;font-size:.66rem}
-  .cform button{justify-self:start;background:var(--accent);color:var(--ink);border:none;font-family:var(--mono);font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;padding:16px 32px;cursor:pointer;transition:transform .15s,opacity .2s}
-  .cform button:hover{opacity:.92;transform:translateY(-2px)}
-  .cform .note{font-family:var(--mono);font-size:.62rem;color:var(--mut);letter-spacing:.06em;margin-top:2px}
-  .cform .ok{color:var(--accent)}
-  @media(max-width:620px){.cform .row{grid-template-columns:1fr}}
-
-  /* ===== LOADER (sharp OJ icon screen) ===== */
-  #loader{position:fixed;inset:0;z-index:1000;background:var(--ink);display:flex;align-items:center;justify-content:center;transition:opacity .5s ease,visibility .5s ease;animation:loader-auto 0s 4.5s forwards}
-  #loader.done{opacity:0;visibility:hidden}
-  @keyframes loader-auto{to{opacity:0;visibility:hidden}}
-  .loader-mark{display:flex;align-items:center;gap:10px;font-family:var(--disp);font-weight:800;font-size:clamp(2.4rem,8vw,4rem);letter-spacing:-.04em;color:var(--paper);text-transform:uppercase}
-  .loader-mark .dotmark{width:11px;height:11px;background:var(--accent);border-radius:50%;animation:pulse 1s ease-in-out infinite}
-  .loader-bar{position:absolute;bottom:0;left:0;height:2px;width:0;background:var(--accent);animation:load-fill 1s cubic-bezier(.5,0,.2,1) forwards}
-  @keyframes load-fill{from{width:0}to{width:100%}}
-  @keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.55);opacity:.55}}
-
-  /* ===== VISUAL POLISH (real, no images — sharp technical panels) ===== */
-  .visual{cursor:pointer;transition:border-color .35s ease,transform .35s cubic-bezier(.16,1,.3,1)}
-  .visual::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line-2) 1px,transparent 1px),linear-gradient(90deg,var(--line-2) 1px,transparent 1px);background-size:36px 36px;opacity:.45;pointer-events:none}
-  .visual:hover{border-color:color-mix(in srgb,var(--accent) 45%,transparent)}
-  .visual:hover .big{transform:translateY(-3px)}
-  .visual .big{transition:transform .45s cubic-bezier(.16,1,.3,1);position:relative;z-index:1}
-  .visual .vtop,.visual>.tag{position:relative;z-index:1}
-  .visual .open-cue{position:absolute;right:24px;bottom:24px;z-index:1;display:flex;align-items:center;gap:6px;font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);opacity:0;transform:translateX(-6px);transition:opacity .3s,transform .3s,color .3s}
-  .visual:hover .open-cue{opacity:1;transform:none;color:var(--accent)}
-  @media(hover:none){.visual .open-cue{opacity:1;transform:none;color:var(--accent)}}
-  .visual:focus-visible,.cform input:focus-visible,.cform button:focus-visible,.contact-links a:focus-visible,.p-actions a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-
-  /* Per-card actions (injected from projects.js so links never drift) */
-  .p-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-  .p-actions a{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;padding:13px 20px;border:1px solid var(--line);border-radius:var(--r);color:var(--paper);transition:border-color .2s,color .2s,transform .15s,opacity .2s}
-  .p-actions a:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
-  .p-actions a.primary{background:var(--accent);color:var(--ink);border-color:var(--accent)}
-  .p-actions a.primary:hover{color:var(--ink);opacity:.92}
-
-  /* ===== MODAL (project quick-view) ===== */
-  .modal{position:fixed;inset:0;z-index:300;display:flex;align-items:center;justify-content:center;padding:28px;opacity:0;visibility:hidden;transition:opacity .35s ease,visibility .35s ease}
-  .modal.open{opacity:1;visibility:visible}
-  .modal-scrim{position:absolute;inset:0;background:var(--scrim)}
-  .modal-card{position:relative;width:min(680px,100%);max-height:88vh;overflow:auto;background:var(--panel);border:1px solid var(--line);padding:40px;transform:translateY(18px) scale(.98);transition:transform .4s cubic-bezier(.16,1,.3,1)}
-  .modal.open .modal-card{transform:none}
-  .modal-card::after{content:"";position:absolute;inset:0;background:radial-gradient(90% 60% at 100% 0%,var(--glow),transparent 55%);pointer-events:none}
-  .modal-close{position:absolute;top:18px;right:18px;background:none;border:1px solid var(--line);color:var(--paper);width:38px;height:38px;cursor:pointer;font-family:var(--mono);font-size:1rem;transition:border-color .2s,color .2s}
-  .modal-close:hover{border-color:var(--accent);color:var(--accent)}
-  .modal-card .m-idx{font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;color:var(--accent);text-transform:uppercase}
-  .modal-card h3{font-family:var(--disp);font-weight:800;font-size:clamp(2rem,6vw,3rem);letter-spacing:-.03em;text-transform:uppercase;line-height:.96;margin:14px 0 6px}
-  .modal-card .m-role{font-family:var(--mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-bottom:22px}
-  .modal-card .m-sum{font-size:1.12rem;line-height:1.55;margin-bottom:22px}
-  .modal-card .m-cta{display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:var(--ink);font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;padding:14px 26px;text-decoration:none;transition:transform .15s,opacity .2s}
-  .modal-card .m-cta:hover{transform:translateY(-2px);opacity:.92}
-  @media(max-width:620px){
-    .modal{padding:14px}
-    .modal-card{padding:30px 22px;max-height:92vh}
-    .modal-close{top:12px;right:12px;width:44px;height:44px}
-  }
-
-  /* ===== ACTIVE NAV ===== */
-  nav a.active{color:var(--accent)}
-
-  /* ===== FUTURISTIC LAYER ===== */
-  #bg3d{position:absolute;inset:0;width:100%;height:100%;z-index:0;opacity:.78;pointer-events:none}
-  header .wrap,header .scroll-cue{position:relative;z-index:1}
-  .nav-hud{font-family:var(--mono);font-size:.6rem;letter-spacing:.2em;color:var(--mut);text-transform:uppercase;display:flex;align-items:center;gap:8px}
-  .nav-hud .live{width:6px;height:6px;background:var(--accent);border-radius:50%;animation:pulse 1.6s ease-in-out infinite}
-  @media(max-width:520px){.nav-hud{display:none}}
-  .project .visual{transform-style:preserve-3d}
-
-  @media (prefers-reduced-motion: reduce){
-    .loader-bar,.loader-mark .dotmark,.nav-hud .live{animation:none}
-    #loader{transition:none}
-    #bg3d{display:none}
-  }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <div id="progress"></div>
-<div class="cursor-dot" id="cursor"></div>
-<div class="grain" aria-hidden="true"></div>
 
-<nav aria-label="Primary">
-  <div class="brand">Onazi Treasure OJ</div>
-  <div class="nav-hud" aria-hidden="true"><span class="live"></span><span id="hud">ABV --:--:--</span></div>
-  <div class="links">
-    <a href="#about">About</a>
-    <a href="#work">Work</a>
-    <a href="#more">More</a>
-    <a href="#contact">Contact</a>
+<!-- NAV -->
+<nav class="site-nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="#top">Onazi Treasure OJ</a>
+    <div class="nav-links">
+      <a href="#work">Work</a>
+      <a href="#about">Profile</a>
+      <a href="#studio">Synth</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-right">
+      <button class="menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
   </div>
-  <button class="menu-btn" id="menu-btn" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
 </nav>
 
 <div class="mobile-menu" id="mobile-menu">
-  <a href="#about"><span class="mi">01</span>About</a>
-  <a href="#work"><span class="mi">02</span>Work</a>
-  <a href="#more"><span class="mi">03</span>More</a>
+  <a href="#work"><span class="mi">01</span>Work</a>
+  <a href="#about"><span class="mi">02</span>Profile</a>
+  <a href="#studio"><span class="mi">03</span>Synth</a>
   <a href="#contact"><span class="mi">04</span>Contact</a>
   <div class="mm-foot">Onazi Treasure OJ &middot; Abuja &middot; Remote Worldwide</div>
 </div>
 
-<header>
+<!-- HERO -->
+<header class="hero" id="top">
   <canvas id="bg3d" aria-hidden="true"></canvas>
   <div class="wrap">
-    <div class="eyebrow mono"><span class="dot"></span><span>Full-Stack Engineer &middot; Creative Technologist</span></div>
-    <h1>
-      <span class="line"><span class="w">Onazi</span> <span class="w">Treasure</span></span>
-      <span class="line"><span class="w ac">OJ</span></span>
-    </h1>
-    <p class="lede">Full-stack engineer with 8+ years shipping production-grade applications across web, mobile, and desktop. I own the whole lifecycle: architecture, engineering, UI, and deployment.</p>
-    <div class="meta-row">
-      <div class="m"><div class="k mono">Discipline</div><div class="v">Engineering &amp; Creative Tech</div></div>
-      <div class="m"><div class="k mono">Stack</div><div class="v">TypeScript &middot; Rust &middot; Python</div></div>
-      <div class="m"><div class="k mono">Based</div><div class="v">Abuja &middot; Remote Worldwide</div></div>
+    <p class="hero-kicker">Onazi Treasure OJ <span>&middot; Software Engineer</span></p>
+    <h1>Desktop software, audio plugins, and <span class="ac">private systems.</span></h1>
+    <p class="hero-lede">8+ years designing and shipping complete web, desktop, and audio products. One builder from architecture and interface design to launch.</p>
+    <div class="hero-ctas">
+      <a class="btn primary" href="#contact">Start a project<svg class="ic" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="text-link" href="#work">See selected work<svg class="ic" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+    </div>
+    <div class="hero-meta">
+      <div>
+        <div class="k">Core stack</div>
+        <div class="v">TypeScript, Rust, Python</div>
+      </div>
+      <div>
+        <div class="k">Availability</div>
+        <div class="v">Full-time, contract, or custom build</div>
+      </div>
+      <div>
+        <div class="k">Location</div>
+        <div class="v">Abuja &middot; Remote worldwide</div>
+      </div>
     </div>
   </div>
-  <div class="scroll-cue mono"><span>Scroll</span><svg class="ic" viewBox="0 0 24 24"><path d="M12 4v16M6 14l6 6 6-6"/></svg></div>
 </header>
 
-<!-- MARQUEE -->
-<div class="marquee" aria-hidden="true">
-  <div class="marquee-track">
-    <i>Engineering<span class="star">&#10039;</span></i><i>Creative Direction<span class="star">&#10039;</span></i><i>Music Production<span class="star">&#10039;</span></i><i>Systems Architecture<span class="star">&#10039;</span></i><i>iOS Development<span class="star">&#10039;</span></i><i>Legal Tech<span class="star">&#10039;</span></i>
-    <i>Engineering<span class="star">&#10039;</span></i><i>Creative Direction<span class="star">&#10039;</span></i><i>Music Production<span class="star">&#10039;</span></i><i>Systems Architecture<span class="star">&#10039;</span></i><i>iOS Development<span class="star">&#10039;</span></i><i>Legal Tech<span class="star">&#10039;</span></i>
-  </div>
-</div>
-
-<!-- STATS -->
-<div class="stats-band">
-  <div class="wrap">
-    <div class="stats reveal">
-      <div class="stat"><div class="n" data-target="8" data-suffix="+">0</div><div class="l mono">Years Shipping</div></div>
-      <div class="stat"><div class="n" data-target="20" data-suffix="+">0</div><div class="l mono">Inner Apps in DEX</div></div>
-      <div class="stat"><div class="n" data-target="5" data-suffix="">0</div><div class="l mono">Domains</div></div>
-      <div class="stat"><div class="n" data-target="6" data-suffix="">0</div><div class="l mono">Flagship Projects</div></div>
-    </div>
-  </div>
-</div>
-
-<!-- ABOUT -->
-<section id="about">
-  <div class="wrap">
-    <div class="sec-head reveal"><span class="num">01</span><span class="bar"></span><h2>Profile</h2></div>
-    <div class="about-grid">
-      <div class="reveal">
-        <p>I work at the intersection of systems engineering and creative technology, with a track record of independent delivery, contractor leadership, and multi-domain execution across web, mobile, and desktop.</p>
-        <p>The work spans desktop and native engineering, OS-level systems architecture, iOS development, legal-tech automation, and creative technology. A single aesthetic runs through all of it: clean, minimal, exact.</p>
-        <p>B.Sc. Physics. Available full-time, contract, or remote &mdash; worldwide.</p>
-      </div>
-      <div class="skills reveal">
-        <div class="skill-row"><span class="lhs"><svg class="ic" viewBox="0 0 24 24"><path d="M8 3l-5 9 5 9M16 3l5 9-5 9"/></svg><span class="label">Languages</span></span><span class="tags">TypeScript / JavaScript / Rust / Python</span></div>
-        <div class="skill-row"><span class="lhs"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14"/><path d="M3 9h18M8 21h8"/></svg><span class="label">Frameworks</span></span><span class="tags">React / Electron / Node.js / Tauri</span></div>
-        <div class="skill-row"><span class="lhs"><svg class="ic" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16"/><path d="M9 9h6v6H9z"/></svg><span class="label">Systems</span></span><span class="tags">OS-Level Architecture / CLI Tooling</span></div>
-        <div class="skill-row"><span class="lhs"><svg class="ic" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5"/></svg><span class="label">Disciplines</span></span><span class="tags">Prompt Eng. / Data Analysis / UI&middot;UX</span></div>
-        <div class="skill-row"><span class="lhs"><svg class="ic" viewBox="0 0 24 24"><path d="M5 3h11l3 3v15H5zM14 3v4h4"/></svg><span class="label">Legal Tech</span></span><span class="tags">Contract Automation / IP / Filings</span></div>
-        <div class="skill-row"><span class="lhs"><svg class="ic" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg><span class="label">Creative</span></span><span class="tags">Music / Mastering / Brand Identity</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- WORK -->
+<!-- 01 SELECTED WORK -->
 <section id="work">
   <div class="wrap">
-    <div class="sec-head reveal"><span class="num">02</span><span class="bar"></span><h2>Selected Work</h2></div>
+    <div class="sec-head reveal"><span class="num">01</span><h2>Selected Work</h2><span class="bar"></span></div>
 
-    <!-- DEX -->
-    <article class="project reveal" data-project="dex">
-      <div>
-        <div class="idx">P / 01</div>
-        <h3>DEX</h3>
-        <div class="role">Cross-platform desktop control hub</div>
-        <p class="desc">A personal control hub built as a semi-OS: 20+ inner apps, a gaming platform, file transfer, and automation, sitting on a Rust native core that replaces JavaScript for performance-critical systems. Includes the Vinx video editor and a cloud-backed update distribution model.</p>
-        <div class="feat">
-          <span>Rust Core</span><span>Electron</span><span>20+ Inner Apps</span><span>Vinx Editor</span><span>Phantom Mode</span><span>Xenon Reallocation</span>
+    <div class="work-bar reveal">
+      <div class="filter-tabs" role="tablist" aria-label="Filter projects">
+        <button class="filter-tab active" type="button" data-filter="all">All</button>
+        <button class="filter-tab" type="button" data-filter="desktop">Desktop</button>
+        <button class="filter-tab" type="button" data-filter="audio">Audio</button>
+        <button class="filter-tab" type="button" data-filter="security">Security</button>
+        <button class="filter-tab" type="button" data-filter="opensource">Open Source</button>
+      </div>
+      <span class="work-count" id="work-count">6 projects</span>
+    </div>
+
+    <!-- ENLARGED FLAGSHIP FEATURE: MAGNIFY -->
+    <article class="feature-project reveal" data-project="magnify" data-cats="desktop security">
+      <div class="feature-head">
+        <div>
+          <div class="project-eyebrow">01 / Desktop &middot; Security &middot; Windows x64</div>
+          <h3>Magnify</h3>
+          <p class="project-desc">Live system monitor, privacy scanner, and folder workspace. Scores running processes for risks, flags trackers and camera/mic permissions, and maps how files connect &mdash; 100% on-device with zero fake data.</p>
+        </div>
+        <div class="feature-actions">
+          <a class="btn primary sm" href="https://github.com/onazioj179-lab/TOOLS-REPO/releases/download/magnify-v1.9.6/Magnify_1.9.6_x64-setup.exe" target="_blank" rel="noopener">Download v1.9.6<svg class="ic" viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5M5 20h14"/></svg></a>
+          <a class="text-link" href="case.html?p=magnify">Case study<svg class="ic" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
         </div>
       </div>
-      <div class="visual">
-        <div class="vtop"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13"/><path d="M3 9h18M8 21h8M12 17v4"/></svg><span class="tag">Desktop / Native</span></div>
-        <div class="big">DEX</div>
-        <span class="tag">Semi-OS &middot; Control Hub</span>
-        <span class="open-cue">View<svg class="ic" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+
+      <div class="product-frame" data-gallery-card>
+        <div class="media-stage large" data-open-modal="magnify" role="button" tabindex="0" aria-label="Inspect Magnify screenshots">
+          <img src="assets/magnify/overview.png" alt="Magnify Overview — live system dashboard, CPU and memory gauges, scan and report">
+        </div>
+        <div class="frame-bar">
+          <div class="frame-tabs">
+            <button class="frame-tab active" type="button" data-src="assets/magnify/overview.png" data-alt="Magnify Overview dashboard">Overview</button>
+            <button class="frame-tab" type="button" data-src="assets/magnify/observatory.png" data-alt="Magnify Observatory health view">Observatory</button>
+            <button class="frame-tab" type="button" data-src="assets/magnify/privacy.png" data-alt="Magnify Privacy risk score">Privacy</button>
+            <button class="frame-tab" type="button" data-src="assets/magnify/priorities.png" data-alt="Magnify Priorities findings graph">Priorities</button>
+          </div>
+          <span class="frame-hint">Click screen to zoom</span>
+        </div>
       </div>
     </article>
 
-    <!-- MAGNIFY -->
-    <article class="project reveal" data-project="magnify">
-      <div>
-        <div class="idx">P / 02 &middot; Available</div>
-        <h3>Magnify</h3>
-        <div class="role">Live System Monitor &middot; Privacy Scanner &middot; Workspace</div>
-        <p class="desc">A live system monitor, privacy scanner, and visual workspace for understanding your digital environment. It watches CPU, memory, network and running programs in plain language &mdash; scoring every process and flagging spyware, stalkerware, and connections to known-bad servers. It scans trackers, fingerprinting and risky permissions with clear do-this-next guidance, then turns any folder into a living map of how your files, media and configs connect &mdash; search everything, compare folders, and pin findings into saved investigations. No fake data: everything is real and from your own device.</p>
-        <div class="feat">
-          <span>System Monitor</span><span>Privacy Scanner</span><span>Process Scoring</span><span>Spyware / Stalkerware Detection</span><span>Workspace Mapping</span><span>100% On-Device</span>
-        </div>
-      </div>
-      <div class="visual">
-        <div class="vtop"><svg class="ic" viewBox="0 0 24 24"><path d="M3 12h4l2 6 4-12 2 6h6"/></svg><span class="tag">Desktop / Security</span></div>
-        <div class="big">Magnify</div>
-        <span class="tag">Out Now &middot; Windows x64</span>
-        <span class="open-cue">View<svg class="ic" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-      </div>
-    </article>
+    <div class="projects-list">
 
-    <!-- PATH MAP -->
-    <article class="project reveal" data-project="pathmap">
-      <div>
-        <div class="idx">P / 03 &middot; <a href="https://github.com/onazioj179-lab/pathmap" target="_blank" rel="noopener">github / pathmap</a></div>
-        <h3>PathMap</h3>
-        <div class="role">Encrypted real-time location for private teams</div>
-        <p class="desc">A proprietary commercial location-tracking platform for operations teams, private fleets, and regulated deployments. Device locations are end-to-end encrypted so the server only ever sees ciphertext &mdash; AES-256-GCM with X25519 key exchange and rotating session keys.</p>
-        <div class="feat">
-          <span>TypeScript</span><span>Python</span><span>End-to-End Encryption</span><span>Offline Routing (A* / Dijkstra)</span><span>Geofencing</span><span>Ghost Mode</span>
+      <!-- AURUM -->
+      <article class="project reveal" data-project="aurum" data-cats="audio desktop">
+        <div>
+          <div class="project-eyebrow">02 / Audio Plugin &middot; Windows x64</div>
+          <h3>Aurum</h3>
+          <p class="project-desc">Mastering-grade four-band saturator with tape, tube, and transformer models. Includes loudness targeting, automatic key and BPM detection, and exportable drum, bass, and melody stems.</p>
+          <div class="project-actions">
+            <a class="btn sm" href="https://github.com/onazioj179-lab/TOOLS-REPO/releases/download/aurum-v1.5.8/AURUM-Setup-1.5.8-x64.exe" target="_blank" rel="noopener">Download v1.5.8<svg class="ic" viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5M5 20h14"/></svg></a>
+            <a class="text-link" href="case.html?p=aurum">Case study<svg class="ic" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
         </div>
-      </div>
-      <div class="visual">
-        <div class="vtop"><svg class="ic" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 5-3.5 7.5-7 9-3.5-1.5-7-4-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg><span class="tag">Web / Security</span></div>
-        <div class="big">Path<br>Map</div>
-        <span class="tag">Encrypted &middot; Real-Time</span>
-        <span class="open-cue">View<svg class="ic" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-      </div>
-    </article>
+        <div class="product-frame" data-gallery-card>
+          <div class="media-stage contain" data-open-modal="aurum" role="button" tabindex="0" aria-label="Inspect Aurum screenshots">
+            <img src="assets/aurum/aurum2.png" alt="Aurum Stems view with live waveform and analog drive" loading="lazy">
+          </div>
+          <div class="frame-bar">
+            <div class="frame-tabs">
+              <button class="frame-tab active" type="button" data-src="assets/aurum/aurum2.png" data-alt="Aurum Stems view">Stems &amp; Waveform</button>
+              <button class="frame-tab" type="button" data-src="assets/aurum/aurum.png" data-alt="Aurum 4-band saturation controls">4-Band Control</button>
+            </div>
+            <span class="frame-hint">Click screen to zoom</span>
+          </div>
+        </div>
+      </article>
 
-    <!-- AURUM -->
-    <article class="project reveal" data-project="aurum">
-      <div>
-        <div class="idx">P / 04 &middot; Available</div>
-        <h3>Aurum</h3>
-        <div class="role">Multiband saturation &amp; mastering plugin</div>
-        <p class="desc">A mastering-grade multiband saturator: drive four bands &mdash; LOW, LOW-MID, HI-MID, HIGH &mdash; independently through TAPE, TUBE or TRANSFORMER models. One-dial character glue, full LUFS metering, auto key/BPM, and real HPSS source separation into KICK / DRUMS / BASS / MELODY. Transparent until you turn a knob.</p>
-        <div class="feat">
-          <span>4-Band Saturation</span><span>Tape / Tube / Transformer</span><span>Character Glue</span><span>LUFS Metering</span><span>HPSS Stem Separation</span><span>WAV / Stem Export</span>
+      <!-- SABLE -->
+      <article class="project reveal" data-project="sable" data-cats="audio desktop">
+        <div>
+          <div class="project-eyebrow">03 / Synthesizer &middot; Windows x64</div>
+          <h3>Sable</h3>
+          <p class="project-desc">Analog-style software synthesizer with dual oscillators, sub bass, built-in arpeggiator, effects rack, and 64 factory presets inside a calm interface.</p>
+          <div class="project-actions">
+            <a class="btn sm" href="https://github.com/onazioj179-lab/TOOLS-REPO/releases/download/sable-v1.0.5/SABLE_1.0.5_x64-setup.exe" target="_blank" rel="noopener">Download v1.0.5<svg class="ic" viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5M5 20h14"/></svg></a>
+            <a class="text-link" href="#studio">Play browser synth<svg class="ic" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
         </div>
-      </div>
-      <div class="visual">
-        <div class="vtop"><svg class="ic" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg><span class="tag">Audio / Plugin</span></div>
-        <div class="big">Aurum</div>
-        <span class="tag">Out Now &middot; Windows x64</span>
-        <span class="open-cue">View<svg class="ic" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-      </div>
-    </article>
+        <div class="product-frame">
+          <div class="media-stage contain" data-open-modal="sable" role="button" tabindex="0" aria-label="Inspect Sable screenshot">
+            <img src="assets/sable/sable.png" alt="Sable analog-style synthesizer interface" loading="lazy">
+          </div>
+          <div class="frame-bar">
+            <span class="frame-hint" style="display:inline">OSC Panel &middot; v1.0.5</span>
+            <a class="text-link" href="case.html?p=sable" style="font-size:.8rem">Case study<svg class="ic" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+        </div>
+      </article>
 
-    <!-- SABLE -->
-    <article class="project reveal" data-project="sable">
-      <div>
-        <div class="idx">P / 05 &middot; Available</div>
-        <h3>Sable</h3>
-        <div class="role">Analog-style software synthesizer</div>
-        <p class="desc">A powerful analog-style synth that runs on your computer &mdash; the deep, warm sound of a classic hardware synth without the hardware. Two oscillators plus sub, three filter characters, four envelopes, three LFOs and a 32-slot mod matrix; arpeggiator, step sequencer, and a master FX rack. Big basses, soaring leads, lush pads, in a clean black-and-white interface.</p>
-        <div class="feat">
-          <span>2 Oscillators + Sub</span><span>3 Filter Characters</span><span>32-Slot Mod Matrix</span><span>Arp + Step Sequencer</span><span>Master FX Rack</span><span>64 Presets + Unlimited</span>
+      <!-- DEX -->
+      <article class="project reveal" data-project="dex" data-cats="desktop">
+        <div>
+          <div class="project-eyebrow">04 / Desktop Control Hub</div>
+          <h3>DEX</h3>
+          <p class="project-desc">All-in-one desktop control hub built on a native Rust core. Combines 20+ built-in utilities, the Vinx video editor, file transfer, gaming, and smart resource controls.</p>
+          <div class="project-actions">
+            <a class="text-link" href="case.html?p=dex">Case study<svg class="ic" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
         </div>
-      </div>
-      <div class="visual">
-        <div class="vtop"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14"/><path d="M8 5v9M12 5v9M16 5v9M3 14h18"/></svg><span class="tag">Audio / Synth</span></div>
-        <div class="big">Sable</div>
-        <span class="tag">Out Now &middot; Windows x64</span>
-        <span class="open-cue">View<svg class="ic" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-      </div>
-    </article>
+        <div class="product-frame" data-mock-tabs>
+          <div class="demo-stage">
+            <div class="demo-pane active" data-pane-id="hub">
+              <div class="demo-top">
+                <div>
+                  <div class="demo-label">Resource Mode</div>
+                  <div class="demo-title" id="dex-mode-lbl">Balanced &middot; 20+ apps ready</div>
+                </div>
+                <button class="demo-btn" type="button" id="dex-phantom-btn">Phantom Mode: Off</button>
+              </div>
+              <div class="demo-metrics">
+                <div class="demo-metric">
+                  <div class="mk">CPU Footprint</div>
+                  <div class="mv" id="dex-cpu">14%</div>
+                  <div class="demo-bar"><i id="dex-cpu-bar" style="width:36%"></i></div>
+                </div>
+                <div class="demo-metric">
+                  <div class="mk">Memory Use</div>
+                  <div class="mv" id="dex-ram">410 MB</div>
+                  <div class="demo-bar"><i id="dex-ram-bar" style="width:54%"></i></div>
+                </div>
+              </div>
+              <div class="demo-label">Illustrative control preview &mdash; toggle Phantom Mode to compare load.</div>
+            </div>
+            <div class="demo-pane" data-pane-id="apps">
+              <div class="demo-label">Included Modules</div>
+              <div class="demo-modules">
+                <div class="demo-mod"><b>Vinx</b>Video editor</div>
+                <div class="demo-mod"><b>Relay</b>File transfer</div>
+                <div class="demo-mod"><b>Arcade</b>Game hub</div>
+                <div class="demo-mod"><b>Xenon</b>Resource tuner</div>
+                <div class="demo-mod"><b>Flow</b>Automation</div>
+                <div class="demo-mod"><b>Updater</b>Cloud sync</div>
+              </div>
+              <div class="demo-label">Private build &mdash; walkthrough available on request.</div>
+            </div>
+          </div>
+          <div class="frame-bar">
+            <div class="frame-tabs">
+              <button class="frame-tab active" type="button" data-pane="hub">Power</button>
+              <button class="frame-tab" type="button" data-pane="apps">Modules</button>
+            </div>
+          </div>
+        </div>
+      </article>
 
-    <!-- HAMMA -->
-    <article class="project reveal" data-project="hamma">
-      <div>
-        <div class="idx">P / 06 &middot; Open Source</div>
-        <h3>HAMMA</h3>
-        <div class="role">Local file compression &amp; archive workspace</div>
-        <p class="desc">A free local workspace for file compression, archive extraction, and media conversion. Standard archives and browser-based SPK restoration share one workflow, with searchable history and measured compression savings. Files are processed on your device. Built by Onazi Treasure OJ and open source under the MIT license.</p>
-        <div class="feat">
-          <span>Local Processing</span><span>File Compression</span><span>Archive Extraction</span><span>SPK Restoration</span><span>Media Conversion</span><span>Searchable History</span>
+      <!-- PATHMAP -->
+      <article class="project reveal" data-project="pathmap" data-cats="security">
+        <div>
+          <div class="project-eyebrow">05 / Private Location Platform</div>
+          <h3>PathMap</h3>
+          <p class="project-desc">End-to-end encrypted location tracking for private teams and fleets. Coordinates are locked on the device before transmission so the server only stores unreadable ciphertext.</p>
+          <div class="project-actions">
+            <a class="btn sm" href="https://github.com/onazioj179-lab/pathmap" target="_blank" rel="noopener">GitHub<svg class="ic" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+            <a class="text-link" href="case.html?p=pathmap">Case study<svg class="ic" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
         </div>
-      </div>
-      <div class="visual">
-        <div class="vtop"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="15"/><path d="M3 9h18M9 5V3h6v2M12 11v6M9 14l3 3 3-3"/></svg><span class="tag">Web / File Tools</span></div>
-        <div class="big">HAMMA</div>
-        <span class="tag">Open Source &middot; Local Workspace</span>
-        <span class="open-cue">View<svg class="ic" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-      </div>
-    </article>
+        <div class="product-frame">
+          <div class="demo-stage">
+            <div class="demo-label" id="pm-status">Device view &middot; Decrypted locally</div>
+            <div id="pm-device" style="display:flex;flex-direction:column;flex:1;justify-content:center">
+              <svg class="map-svg" viewBox="0 0 360 140" aria-label="Private route diagram">
+                <g stroke="rgba(255,255,255,0.06)" stroke-width="1">
+                  <path d="M0 35h360M0 70h360M0 105h360M60 0v140M120 0v140M180 0v140M240 0v140M300 0v140"/>
+                </g>
+                <circle cx="268" cy="48" r="32" fill="rgba(0,200,255,0.06)" stroke="rgba(0,200,255,0.35)" stroke-dasharray="4 4"/>
+                <path d="M52 108 C110 102, 132 58, 192 66 S238 52, 268 48" fill="none" stroke="#00C8FF" stroke-width="2.2" stroke-linecap="round"/>
+                <circle cx="52" cy="108" r="4.5" fill="#F4F2EC"/>
+                <circle cx="268" cy="48" r="5.5" fill="#00C8FF"/>
+                <text x="42" y="128" fill="rgba(244,242,236,0.72)" font-family="monospace" font-size="9">ORIGIN</text>
+                <text x="235" y="96" fill="rgba(0,200,255,0.9)" font-family="monospace" font-size="9">SAFE ZONE</text>
+              </svg>
+            </div>
+            <div id="pm-server" style="display:none;flex-direction:column;flex:1;justify-content:center">
+              <div class="cipher-block">
+                payload: "9f3a8c12e04b77d19aa3f0218c6b4e9d1072fa..."<br>
+                nonce:   "c482e109f7a23b18d5"<br>
+                status:  LOCKED — unreadable without team key
+              </div>
+            </div>
+            <div class="demo-label">Offline routing &middot; Geofencing &middot; Ghost Mode</div>
+          </div>
+          <div class="frame-bar">
+            <div class="frame-tabs">
+              <button class="frame-tab active" type="button" data-pm-mode="device">Device View</button>
+              <button class="frame-tab" type="button" data-pm-mode="server">Server View</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- HAMMA -->
+      <article class="project reveal" data-project="hamma" data-cats="desktop opensource">
+        <div>
+          <div class="project-eyebrow">06 / Open Source &middot; MIT License</div>
+          <h3>HAMMA</h3>
+          <p class="project-desc">Local workspace for compressing files, extracting archives, and converting media. Everything runs on your own machine with zero cloud uploads.</p>
+          <div class="project-actions">
+            <a class="btn sm" href="https://github.com/onazioj179-lab/Hamma-" target="_blank" rel="noopener">GitHub<svg class="ic" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+            <a class="text-link" href="case.html?p=hamma">Case study<svg class="ic" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+        </div>
+        <div class="product-frame">
+          <div class="demo-stage">
+            <div class="demo-top">
+              <div>
+                <div class="demo-label">Engine</div>
+                <div class="demo-title" id="hamma-engine">Local Processor</div>
+              </div>
+              <span class="demo-label" id="hamma-priv" style="color:#00C8FF">On-device only</span>
+            </div>
+            <div class="demo-rows">
+              <div class="demo-row"><span>Typical savings</span><span class="ac" id="hamma-saved">38% smaller</span></div>
+              <div class="demo-row" id="hamma-note">Universal archive for sharing across Windows, macOS, and Linux.</div>
+            </div>
+            <div class="demo-label">Select a format below to inspect the local engine.</div>
+          </div>
+          <div class="frame-bar">
+            <div class="frame-tabs">
+              <button class="frame-tab active" type="button" data-hamma-fmt="zip">ZIP</button>
+              <button class="frame-tab" type="button" data-hamma-fmt="xz">XZ</button>
+              <button class="frame-tab" type="button" data-hamma-fmt="spk">SPK</button>
+              <button class="frame-tab" type="button" data-hamma-fmt="zstd">ZSTD</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
   </div>
 </section>
 
-<!-- MORE -->
-<section id="more">
+<!-- 02 PROFILE -->
+<section id="about">
   <div class="wrap">
-    <div class="sec-head reveal"><span class="num">03</span><span class="bar"></span><h2>More</h2></div>
-    <div class="more-grid reveal">
-      <div class="more-cell">
-        <div class="ct"><svg class="ic" viewBox="0 0 24 24"><path d="M5 3h11l3 3v15H5zM14 3v4h4"/></svg><span>Legal Tech</span></div>
-        <h4>Legal Services</h4>
-        <p>Client communications, automated drafting, and filings.</p>
+    <div class="sec-head reveal"><span class="num">02</span><h2>Profile</h2><span class="bar"></span></div>
+    <div class="profile-grid">
+      <div class="profile-bio reveal">
+        <p>I work directly with founders, teams, and creators to turn complex ideas into calm, reliable software. Over 8+ years, I&rsquo;ve shipped full products across web, desktop, mobile, and audio.</p>
+        <p>One aesthetic runs through all of it: clear structure, minimal friction, and software that respects the user&rsquo;s machine. B.Sc. Physics. Based in Abuja and working remotely worldwide.</p>
       </div>
-      <div class="more-cell">
-        <div class="ct"><svg class="ic" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg><span>Sound</span></div>
+      <div class="cap-list reveal">
+        <div class="cap-item">
+          <h3>Web &amp; Desktop</h3>
+          <p>Complete products from architecture and UI to deployment. Core language: TypeScript.</p>
+        </div>
+        <div class="cap-item">
+          <h3>Systems &amp; Tools</h3>
+          <p>Fast native engines, monitors, and local utilities. Core languages: Rust and Python.</p>
+        </div>
+        <div class="cap-item">
+          <h3>Audio Software</h3>
+          <p>Custom synthesizers, mastering plugins, stem separation, mixing, and licensing.</p>
+        </div>
+        <div class="cap-item">
+          <h3>Legal Workflows</h3>
+          <p>Automated contract drafting, filings, and private client communication tools.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 LIVE SYNTH (Represents Audio Engineering Work) -->
+<section id="studio">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="num">03</span><h2>Browser Synth</h2><span class="bar"></span></div>
+    <div class="synth-frame reveal" id="synth-studio">
+      <div class="synth-top">
+        <div>
+          <h3>Sable Mini</h3>
+          <p>A live browser sketch of the audio engine behind Sable and Aurum. Click keys or press A&ndash;K.</p>
+        </div>
+        <div class="synth-actions">
+          <button class="btn sm" type="button" id="syn-chord">Chord</button>
+          <button class="btn sm" type="button" id="syn-arp">Arp</button>
+        </div>
+      </div>
+      <div class="synth-body">
+        <div>
+          <div class="scope-wrap">
+            <canvas id="scope" aria-label="Live audio waveform"></canvas>
+          </div>
+          <div class="piano" role="group" aria-label="Playable keyboard">
+            <button class="key-btn" type="button" data-freq="261.63"><strong>C4</strong>A</button>
+            <button class="key-btn" type="button" data-freq="293.66"><strong>D4</strong>S</button>
+            <button class="key-btn" type="button" data-freq="329.63"><strong>E4</strong>D</button>
+            <button class="key-btn" type="button" data-freq="349.23"><strong>F4</strong>F</button>
+            <button class="key-btn" type="button" data-freq="392.00"><strong>G4</strong>G</button>
+            <button class="key-btn" type="button" data-freq="440.00"><strong>A4</strong>H</button>
+            <button class="key-btn" type="button" data-freq="493.88"><strong>B4</strong>J</button>
+            <button class="key-btn" type="button" data-freq="523.25"><strong>C5</strong>K</button>
+          </div>
+        </div>
+        <div class="synth-knobs">
+          <div class="ctrl">
+            <label>Waveform</label>
+            <div class="wave-row">
+              <button class="wave-btn active" type="button" data-wave="sawtooth">Saw</button>
+              <button class="wave-btn" type="button" data-wave="square">Square</button>
+              <button class="wave-btn" type="button" data-wave="triangle">Tri</button>
+              <button class="wave-btn" type="button" data-wave="sine">Sine</button>
+            </div>
+          </div>
+          <div class="ctrl">
+            <label>Filter Cutoff <b id="syn-cutoff-v">1400 Hz</b></label>
+            <input type="range" id="syn-cutoff" min="180" max="6000" value="1400" aria-label="Filter cutoff">
+          </div>
+          <div class="ctrl">
+            <label>Drive <b id="syn-drive-v">18%</b></label>
+            <input type="range" id="syn-drive" min="0" max="100" value="18" aria-label="Drive">
+          </div>
+          <div class="ctrl">
+            <label>Echo <b id="syn-space-v">28%</b></label>
+            <input type="range" id="syn-space" min="0" max="100" value="28" aria-label="Echo">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="beyond-grid reveal">
+      <div class="beyond-item">
+        <h4>Legal Tech</h4>
+        <p>Client communications, automated contract drafting, and organized filings.</p>
+      </div>
+      <div class="beyond-item">
         <h4>Music</h4>
-        <p>Producer. Production, mixing and licensing.</p>
+        <p>Production, mixing, mastering, and licensing for artists and media.</p>
       </div>
     </div>
   </div>
@@ -610,375 +443,104 @@
   </div>
 </section>
 
-<!-- CONTACT -->
+<!-- 04 CONTACT -->
 <section id="contact">
   <div class="wrap">
-    <div class="sec-head reveal"><span class="num">04</span><span class="bar"></span><h2>Contact</h2></div>
-    <div class="reveal">
-      <div class="contact-h">Let&rsquo;s build<br>something <span class="ac">exact.</span></div>
-
-      <!-- CONTACT FORM (connected to Formspree) -->
-      <form class="cform" action="https://formspree.io/f/xeewkdkp" method="POST" id="cform">
-        <div class="row">
-          <input type="text" name="name" placeholder="Your name" aria-label="Your name" autocomplete="name" required>
-          <input type="email" name="email" placeholder="Your email" aria-label="Your email" autocomplete="email" required>
+    <div class="sec-head reveal"><span class="num">04</span><h2>Contact</h2><span class="bar"></span></div>
+    <div class="contact-grid">
+      <div class="reveal">
+        <div class="contact-h">Let&rsquo;s build<br>something <span class="ac">exact.</span></div>
+        <p class="contact-copy">Available for full-time roles, contracts, and custom builds. I usually reply within 24 hours.</p>
+        <div class="contact-links">
+          <button type="button" data-copy-email>
+            <span class="lhs"><svg class="ic" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>Onazi75@gmail.com</span>
+            <span class="mono" style="color:var(--fg-subtle)">Copy</span>
+          </button>
+          <a href="mailto:Onazi75@gmail.com">
+            <span class="lhs"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Send email directly</span>
+            <svg class="ic" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
+          <a href="https://github.com/onazioj179-lab" target="_blank" rel="noopener">
+            <span class="lhs"><svg class="ic" viewBox="0 0 24 24"><path d="M9 19c-4 1.5-4-2-6-2.5m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 00-1.3-3.2 4.3 4.3 0 00-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 00-6 0C6.3 3.6 5.3 3.9 5.3 3.9a4.3 4.3 0 00-.1 3.2A4.6 4.6 0 003.9 10.3c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V22"/></svg>github.com/onazioj179-lab</span>
+            <svg class="ic" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
         </div>
-        <textarea name="message" placeholder="Tell me about the project" aria-label="Tell me about the project" required></textarea>
-        <button type="submit">Send Message</button>
-        <div class="note" id="form-note" role="status" aria-live="polite">Direct lines below, or send a message here.</div>
-      </form>
-
-      <div class="contact-links">
-        <a href="mailto:Onazi75@gmail.com"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14"/><path d="M3 6l9 7 9-7"/></svg><span>Onazi75@gmail.com</span><svg class="ic arr" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
-        <a href="https://github.com/onazioj179-lab" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24"><path d="M9 19c-4 1.5-4-2-6-2.5m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 00-1.3-3.2 4.3 4.3 0 00-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 00-6 0C6.3 3.6 5.3 3.9 5.3 3.9a4.3 4.3 0 00-.1 3.2A4.6 4.6 0 003.9 10.3c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V22"/></svg><span>github.com/onazioj179-lab</span><svg class="ic arr" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
-        <a href="https://github.com/onazioj179-lab/pathmap" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 5-3.5 7.5-7 9-3.5-1.5-7-4-7-9V6l7-3z"/></svg><span>PathMap Repository</span><svg class="ic arr" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
       </div>
+
+      <form class="cform reveal" action="https://formspree.io/f/xeewkdkp" method="POST" id="cform">
+        <div class="row">
+          <div class="field">
+            <label for="f-name">Name</label>
+            <input id="f-name" type="text" name="name" placeholder="Your name" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="f-email">Email</label>
+            <input id="f-email" type="email" name="email" placeholder="you@company.com" autocomplete="email" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-topic">Inquiry type</label>
+          <select id="f-topic" name="topic">
+            <option value="Custom App">Custom web or desktop app</option>
+            <option value="Full-Time Role">Full-time role</option>
+            <option value="Contract Work">Contract project</option>
+            <option value="Audio / Plugin">Audio plugin or music</option>
+            <option value="Legal Tech">Legal workflow automation</option>
+            <option value="General">General inquiry</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-message">Project details</label>
+          <textarea id="f-message" name="message" placeholder="Tell me what you're building, your timeline, and how I can help." required></textarea>
+        </div>
+        <div class="form-foot">
+          <button class="btn primary" type="submit" id="form-submit">Send message<svg class="ic" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <span class="form-note" id="form-note" role="status" aria-live="polite"></span>
+        </div>
+      </form>
     </div>
   </div>
 </section>
 
 <footer>
-  <span>&copy; 2026 Onazi Treasure OJ</span>
-  <span>Available &middot; Remote Worldwide</span>
+  <div class="wrap footer-inner">
+    <span>&copy; 2026 Onazi Treasure OJ</span>
+    <div class="footer-links">
+      <a href="#top">Top</a>
+      <a href="https://github.com/onazioj179-lab" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
 </footer>
 
-<!-- PROJECT MODAL (quick-view) -->
+<!-- SCREENSHOT INSPECTOR MODAL -->
 <div class="modal" id="modal" aria-hidden="true">
-  <div class="modal-scrim" data-close></div>
   <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="m-title">
-    <button class="modal-close" data-close aria-label="Close">&times;</button>
-    <div class="m-idx" id="m-idx"></div>
-    <h3 id="m-title"></h3>
-    <div class="m-role" id="m-role"></div>
-    <p class="m-sum" id="m-sum"></p>
-    <div class="feat" id="m-feat"></div>
-    <div style="margin-top:28px"><a class="m-cta" id="m-cta" href="#">View full case study<svg class="ic" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a></div>
+    <div class="modal-top">
+      <h3 id="m-title"></h3>
+      <button class="modal-close" type="button" data-close aria-label="Close">
+        <svg class="ic" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="modal-stage" id="m-media">
+      <img id="m-img" alt="">
+    </div>
+    <div class="modal-bar">
+      <span class="modal-cap" id="m-cap"></span>
+      <div class="modal-ctrls">
+        <button class="btn sm" type="button" id="m-prev">Previous</button>
+        <span class="mono" id="m-count" style="color:var(--fg-subtle)">1 / 1</span>
+        <button class="btn sm" type="button" id="m-next">Next</button>
+        <a class="btn primary sm" id="m-case" href="#">Case study</a>
+      </div>
+    </div>
   </div>
 </div>
 
-<!-- Shared project data + motion libraries (CDN, version-pinned) -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
 <script src="projects.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
-
-<script>
-  const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const HAS_GSAP = typeof window.gsap !== 'undefined' && typeof window.ScrollTrigger !== 'undefined';
-  const MOTION = HAS_GSAP && !REDUCED;
-
-  // Reveal on scroll — with a hard failsafe so content can NEVER stay hidden
-  function revealAll(){ document.querySelectorAll('.reveal:not(.in)').forEach(el=>el.classList.add('in')); }
-  try{
-    const io=new IntersectionObserver((es)=>{
-      es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}});
-    },{threshold:.10});
-    document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-  }catch(_){ revealAll(); }
-  addEventListener('load',revealAll);
-  setTimeout(revealAll,900);
-
-  // Scroll progress bar
-  const prog=document.getElementById('progress');
-  addEventListener('scroll',()=>{
-    const h=document.documentElement;
-    const sc=h.scrollTop/((h.scrollHeight-h.clientHeight)||1);
-    prog.style.width=(sc*100)+'%';
-  },{passive:true});
-
-  // Animated stat counters
-  function countUp(el){
-    const target=+el.dataset.target, suf=el.dataset.suffix||'', dur=1500, start=performance.now();
-    (function tick(now){
-      const p=Math.min((now-start)/dur,1), e=1-Math.pow(1-p,3);
-      el.textContent=Math.round(e*target)+suf;
-      if(p<1) requestAnimationFrame(tick);
-    })(start);
-  }
-  const cio=new IntersectionObserver((es)=>{
-    es.forEach(e=>{if(e.isIntersecting){countUp(e.target);cio.unobserve(e.target)}});
-  },{threshold:.4});
-  document.querySelectorAll('.stat .n').forEach(el=>cio.observe(el));
-
-  // Custom cursor
-  const cur=document.getElementById('cursor');
-  if(matchMedia('(hover:hover) and (pointer:fine)').matches){
-    addEventListener('mousemove',e=>{cur.style.left=e.clientX+'px';cur.style.top=e.clientY+'px';},{passive:true});
-    document.querySelectorAll('a,button,.project,.more-cell,.visual,.contact-links a').forEach(el=>{
-      el.addEventListener('mouseenter',()=>cur.classList.add('big'));
-      el.addEventListener('mouseleave',()=>cur.classList.remove('big'));
-    });
-  } else if(cur){ cur.style.display='none'; }
-
-  // Contact form (graceful — only posts if a real Formspree ID is set)
-  const cf=document.getElementById('cform'), note=document.getElementById('form-note');
-  if(cf){
-    cf.addEventListener('submit',async(ev)=>{
-      if(cf.action.includes('FORM_ID')){
-        ev.preventDefault();
-        note.innerHTML='<span class="ok">Form not connected yet — use a direct line below, or set up Formspree.</span>';
-        return;
-      }
-      ev.preventDefault();
-      note.textContent='Sending…';
-      try{
-        const r=await fetch(cf.action,{method:'POST',body:new FormData(cf),headers:{'Accept':'application/json'}});
-        if(r.ok){cf.reset();note.innerHTML='<span class="ok">Message sent. I’ll get back to you.</span>';}
-        else{note.textContent='Something went wrong — email me directly below.';}
-      }catch(_){note.textContent='Network error — email me directly below.';}
-    });
-  }
-
-  // ===== MOTION (GSAP + Lenis) — graceful, reduced-motion aware =====
-  if(MOTION){
-   try {
-    document.documentElement.classList.add('js-motion');
-    gsap.registerPlugin(ScrollTrigger);
-
-    // Smooth inertia scroll (Apple feel)
-    let lenis;
-    if(typeof Lenis !== 'undefined'){
-      lenis = new Lenis({ duration:1.1, easing:t=>Math.min(1,1.001-Math.pow(2,-10*t)), smoothWheel:true });
-      window.__lenis = lenis;
-      lenis.on('scroll', ScrollTrigger.update);
-      gsap.ticker.add((time)=>lenis.raf(time*1000));
-      gsap.ticker.lagSmoothing(0);
-    }
-
-    // Hero intro timeline (takes over from CSS; fromTo so end state is reliably visible)
-    const tl = gsap.timeline({ defaults:{ ease:'power3.out' } });
-    tl.fromTo('.eyebrow', { y:24, autoAlpha:0 }, { y:0, autoAlpha:1, duration:.7 })
-      .fromTo('h1 .w', { yPercent:120, autoAlpha:0 }, { yPercent:0, autoAlpha:1, duration:1, stagger:.09 }, '-=.3')
-      .fromTo('.lede', { y:26, autoAlpha:0 }, { y:0, autoAlpha:1, duration:.8 }, '-=.5')
-      .fromTo('.meta-row .m', { y:22, autoAlpha:0 }, { y:0, autoAlpha:1, duration:.7, stagger:.08 }, '-=.5')
-      .fromTo('.scroll-cue', { autoAlpha:0 }, { autoAlpha:1, duration:.6 }, '-=.2');
-
-    // Failsafe: if the intro never ran (e.g. rAF throttled in a background tab),
-    // reveal the hero outright so content is never permanently hidden.
-    setTimeout(()=>{
-      if(tl.progress() < 0.02){
-        gsap.set('.eyebrow, .lede, .meta-row .m, .scroll-cue', { autoAlpha:1, y:0 });
-        gsap.set('h1 .w', { autoAlpha:1, yPercent:0 });
-      }
-    }, 4000);
-
-    // Subtle hero parallax on scroll
-    gsap.to('header .wrap', {
-      yPercent:14, ease:'none',
-      scrollTrigger:{ trigger:'header', start:'top top', end:'bottom top', scrub:true }
-    });
-
-    // Pinned statement — words light up as you scroll through
-    const words = gsap.utils.toArray('.statement-text .word');
-    ScrollTrigger.create({
-      trigger:'.statement', start:'top top', end:'+=120%', pin:true, scrub:.6,
-      onUpdate:(self)=>{
-        const lit = Math.round(self.progress * words.length);
-        words.forEach((w,i)=> w.classList.toggle('lit', i < lit));
-      }
-    });
-
-    // Gentle parallax on project visuals
-    gsap.utils.toArray('.project .visual').forEach(v=>{
-      gsap.fromTo(v, { yPercent:6 }, {
-        yPercent:-6, ease:'none',
-        scrollTrigger:{ trigger:v, start:'top bottom', end:'bottom top', scrub:true }
-      });
-    });
-
-    // 3D tilt on project panels (desktop only)
-    if(matchMedia('(hover:hover) and (pointer:fine)').matches){
-      gsap.utils.toArray('.project .visual').forEach(v=>{
-        gsap.set(v,{transformPerspective:900});
-        v.addEventListener('mousemove',e=>{
-          const r=v.getBoundingClientRect();
-          const rx=((e.clientY-r.top)/r.height-.5)*-6;
-          const ry=((e.clientX-r.left)/r.width-.5)*6;
-          gsap.to(v,{rotationX:rx,rotationY:ry,duration:.5,ease:'power2.out'});
-        });
-        v.addEventListener('mouseleave',()=>gsap.to(v,{rotationX:0,rotationY:0,duration:.8,ease:'power3.out'}));
-      });
-    }
-
-    // 3D hero background — particle field + wireframe geometry (Three.js)
-    try {
-    const bg=document.getElementById('bg3d');
-    if(bg && typeof THREE!=='undefined'){
-      const headerEl=document.querySelector('header');
-      const renderer=new THREE.WebGLRenderer({canvas:bg,alpha:true,antialias:true,powerPreference:'low-power'});
-      renderer.setPixelRatio(Math.min(devicePixelRatio,2));
-      const scene=new THREE.Scene();
-      const cam=new THREE.PerspectiveCamera(58,1,.1,100); cam.position.z=9;
-      function sizeBg(){const w=headerEl.clientWidth,h=headerEl.clientHeight;renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();}
-      sizeBg(); addEventListener('resize',sizeBg);
-
-      // theme-aware palette — particles must contrast the page bg in BOTH modes
-      const darkMq = matchMedia('(prefers-color-scheme: dark)');
-      const MESH_DARK=0xF3F1EA, MESH_LIGHT=0x0A0A0B, ACC_DARK=0x00C8FF, ACC_LIGHT=0x0086B3;
-
-      // dust field (contrasts the background)
-      const N=520,pos=new Float32Array(N*3);
-      for(let i=0;i<N;i++){pos[i*3]=(Math.random()-.5)*22;pos[i*3+1]=(Math.random()-.5)*12;pos[i*3+2]=(Math.random()-.5)*8;}
-      const pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.BufferAttribute(pos,3));
-      const dustMat=new THREE.PointsMaterial({size:.028,transparent:true});
-      const dust=new THREE.Points(pg,dustMat); scene.add(dust);
-      // accent sparks
-      const N2=90,pos2=new Float32Array(N2*3);
-      for(let i=0;i<N2;i++){pos2[i*3]=(Math.random()-.5)*20;pos2[i*3+1]=(Math.random()-.5)*11;pos2[i*3+2]=(Math.random()-.5)*7;}
-      const pg2=new THREE.BufferGeometry();pg2.setAttribute('position',new THREE.BufferAttribute(pos2,3));
-      const sparkMat=new THREE.PointsMaterial({size:.06,transparent:true});
-      const sparks=new THREE.Points(pg2,sparkMat); scene.add(sparks);
-      // wireframe icosahedron over the accent glow (right side)
-      const icoMat=new THREE.LineBasicMaterial({transparent:true});
-      const ico=new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.IcosahedronGeometry(3.4,1)),icoMat);
-      ico.position.set(4.2,1.2,-1); scene.add(ico);
-      const coreMat=new THREE.LineBasicMaterial({transparent:true});
-      const core=new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.IcosahedronGeometry(1.5,0)),coreMat);
-      core.position.copy(ico.position); scene.add(core);
-
-      function applyBgTheme(){
-        const dark=darkMq.matches;
-        dustMat.color.setHex(dark?MESH_DARK:MESH_LIGHT); dustMat.opacity=dark?.55:.6;
-        icoMat.color.setHex(dark?MESH_DARK:MESH_LIGHT);  icoMat.opacity=dark?.20:.32;
-        sparkMat.color.setHex(dark?ACC_DARK:ACC_LIGHT);  sparkMat.opacity=dark?.95:.9;
-        coreMat.color.setHex(dark?ACC_DARK:ACC_LIGHT);   coreMat.opacity=dark?.45:.55;
-      }
-      applyBgTheme();
-      darkMq.addEventListener('change',applyBgTheme);
-
-      let mx=0,my=0;
-      addEventListener('mousemove',e=>{mx=e.clientX/innerWidth*2-1;my=e.clientY/innerHeight*2-1;},{passive:true});
-      let bgVisible=true;
-      new IntersectionObserver(es=>{bgVisible=es[0].isIntersecting},{threshold:0}).observe(headerEl);
-      gsap.ticker.add((t)=>{
-        if(!bgVisible)return;
-        dust.rotation.y=t*.02; sparks.rotation.y=-t*.016;
-        ico.rotation.y=t*.06; ico.rotation.x=t*.02; core.rotation.y=-t*.09;
-        cam.position.x+=((mx*.9)-cam.position.x)*.04;
-        cam.position.y+=((-my*.5)-cam.position.y)*.04;
-        cam.lookAt(0,0,0);
-        renderer.render(scene,cam);
-      });
-    }
-    } catch(e3d){ /* 3D is decorative — never let it break the rest of the page */ }
-
-    ScrollTrigger.refresh();
-   } catch(errMotion){
-    // Motion failed on this device — guarantee content is visible & interactive
-    document.documentElement.classList.remove('js-motion');
-    document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));
-    document.querySelectorAll('.statement-text .word').forEach(w=>w.classList.add('lit'));
-    document.querySelectorAll('.eyebrow, h1 .w, .lede, .meta-row .m, .scroll-cue').forEach(el=>{el.style.opacity='1';el.style.visibility='visible';el.style.transform='none';});
-   }
-  } else {
-    // No GSAP or reduced motion: ensure the statement reads fully lit
-    document.querySelectorAll('.statement-text .word').forEach(w=>w.classList.add('lit'));
-  }
-
-  // ===== PROJECT MODAL (quick-view) =====
-  const modal=document.getElementById('modal');
-  if(modal && window.PROJECTS){
-    const mIdx=document.getElementById('m-idx'),mTitle=document.getElementById('m-title'),
-          mRole=document.getElementById('m-role'),mSum=document.getElementById('m-sum'),
-          mFeat=document.getElementById('m-feat'),mCta=document.getElementById('m-cta');
-    let lastFocus=null;
-    function openModal(id){
-      const p=window.PROJECTS[id]; if(!p) return;
-      mIdx.textContent='P / '+p.idx+(p.status?'  ·  '+p.status:'');
-      mTitle.textContent=p.title; mRole.textContent=p.role; mSum.textContent=p.summary;
-      mFeat.innerHTML=p.features.map(f=>'<span>'+f+'</span>').join('');
-      mCta.setAttribute('href','case.html?p='+id);
-      modal.classList.add('open'); modal.setAttribute('aria-hidden','false');
-      if(window.__lenis) window.__lenis.stop(); document.body.style.overflow='hidden';
-      lastFocus=document.activeElement; modal.querySelector('.modal-close').focus();
-    }
-    function closeModal(){
-      modal.classList.remove('open'); modal.setAttribute('aria-hidden','true');
-      if(window.__lenis) window.__lenis.start(); document.body.style.overflow='';
-      if(lastFocus && lastFocus.focus) lastFocus.focus();
-    }
-    document.querySelectorAll('.project[data-project]').forEach(a=>{
-      const id=a.getAttribute('data-project'), vis=a.querySelector('.visual');
-      if(vis){ vis.setAttribute('role','button'); vis.setAttribute('tabindex','0');
-        vis.addEventListener('click',()=>openModal(id));
-        vis.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){e.preventDefault();openModal(id);} });
-      }
-    });
-    modal.querySelectorAll('[data-close]').forEach(el=>el.addEventListener('click',closeModal));
-    addEventListener('keydown',e=>{ if(e.key==='Escape'&&modal.classList.contains('open')) closeModal(); });
-  }
-
-  // ===== PROJECT CARD ACTIONS — case study + download, built from projects.js =====
-  if(window.PROJECTS){
-    const arrow='<svg class="ic" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg>';
-    document.querySelectorAll('.project[data-project]').forEach(card=>{
-      const id=card.getAttribute('data-project'), p=window.PROJECTS[id], feat=card.querySelector('.feat');
-      if(!p||!feat) return;
-      const box=document.createElement('div'); box.className='p-actions';
-      if(p.link){
-        const dl=document.createElement('a'); dl.className='primary'; dl.href=p.link.href;
-        dl.target='_blank'; dl.rel='noopener'; dl.innerHTML=p.link.label+arrow;
-        box.appendChild(dl);
-      }
-      const cs=document.createElement('a'); cs.href='case.html?p='+id; cs.innerHTML='Case study'+arrow;
-      box.appendChild(cs);
-      feat.after(box);
-    });
-  }
-
-  // Internal links navigate normally — no transition overlay.
-
-  // ===== MAGNETIC ELEMENTS =====
-  if(matchMedia('(hover:hover) and (pointer:fine)').matches && !REDUCED){
-    document.querySelectorAll('.cform button, nav .brand, .m-cta').forEach(el=>{
-      el.style.transition='transform .25s cubic-bezier(.16,1,.3,1)';
-      el.addEventListener('mousemove',e=>{
-        const r=el.getBoundingClientRect();
-        const mx=e.clientX-(r.left+r.width/2), my=e.clientY-(r.top+r.height/2);
-        el.style.transform='translate('+(mx*0.25)+'px,'+(my*0.35)+'px)';
-      });
-      el.addEventListener('mouseleave',()=>{ el.style.transform=''; });
-    });
-  }
-
-  // ===== ACTIVE NAV HIGHLIGHT =====
-  const navLinks=[...document.querySelectorAll('nav .links a')];
-  const navSections=navLinks.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
-  if(navSections.length){
-    const nio=new IntersectionObserver((es)=>{
-      es.forEach(e=>{ if(e.isIntersecting){
-        const id='#'+e.target.id;
-        navLinks.forEach(a=>a.classList.toggle('active', a.getAttribute('href')===id));
-      }});
-    },{rootMargin:'-45% 0px -50% 0px'});
-    navSections.forEach(s=>nio.observe(s));
-  }
-
-  // ===== MOBILE MENU =====
-  const mbtn=document.getElementById('menu-btn'), mmenu=document.getElementById('mobile-menu');
-  if(mbtn && mmenu){
-    const setMenu=(open)=>{
-      mbtn.classList.toggle('open',open); mmenu.classList.toggle('open',open);
-      mbtn.setAttribute('aria-expanded',String(open));
-      document.body.style.overflow=open?'hidden':'';
-      if(window.__lenis){ open?window.__lenis.stop():window.__lenis.start(); }
-    };
-    mbtn.addEventListener('click',()=>setMenu(!mmenu.classList.contains('open')));
-    mmenu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
-    addEventListener('keydown',e=>{ if(e.key==='Escape'&&mmenu.classList.contains('open')) setMenu(false); });
-  }
-
-  // ===== HUD CLOCK (Abuja local time) =====
-  const hud=document.getElementById('hud');
-  if(hud){
-    const tick=()=>{
-      try{ hud.textContent='ABV '+new Date().toLocaleTimeString('en-GB',{timeZone:'Africa/Lagos',hour12:false})+' · UTC+1'; }
-      catch(_){ hud.textContent='ABV '+new Date().toLocaleTimeString('en-GB',{hour12:false}); }
-    };
-    tick(); setInterval(tick,1000);
-  }
-</script>
-
+<script src="app.js"></script>
 </body>
 </html>
